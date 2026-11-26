@@ -1,9 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,77,92,102"/>
-<area shape="rect" id="Node000001" href="$classlibcoapy_1_1common_1_1CoapUnexpectedError.html" title=" " alt="" coords="140,5,391,45"/>
-<area shape="poly" id="edge85_Node000000_Node000001" title=" " alt="" coords="96,69,139,55,181,43,182,48,141,60,97,74"/>
-<area shape="rect" id="Node000002" href="$classlibcoapy_1_1common_1_1UnresolvableAddress.html" title=" " alt="" coords="152,69,379,109"/>
-<area shape="poly" id="edge86_Node000000_Node000002" title=" " alt="" coords="106,87,152,87,152,92,106,92"/>
-<area shape="rect" id="Node000003" href="$classlibcoapy_1_1llapi_1_1NullPointer.html" title=" " alt="" coords="174,134,357,159"/>
-<area shape="poly" id="edge87_Node000000_Node000003" title=" " alt="" coords="96,104,141,119,193,131,192,136,139,124,94,109"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,83,91,111"/>
+<area shape="rect" id="Node000001" href="$classlibcoapy_1_1common_1_1CoapUnexpectedError.html" title=" " alt="" coords="139,5,389,50"/>
+<area shape="poly" id="edge85_Node000000_Node000001" title=" " alt="" coords="97,75,138,60,179,49,174,52,140,65,100,79"/>
+<area shape="rect" id="Node000002" href="$classlibcoapy_1_1common_1_1UnresolvableAddress.html" title=" " alt="" coords="151,75,376,119"/>
+<area shape="poly" id="edge86_Node000000_Node000002" title=" " alt="" coords="105,94,153,96,148,98,106,100"/>
+<area shape="rect" id="Node000003" href="$classlibcoapy_1_1llapi_1_1NullPointer.html" title=" " alt="" coords="173,143,355,171"/>
+<area shape="poly" id="edge87_Node000000_Node000003" title=" " alt="" coords="97,114,139,129,185,142,179,143,138,134,96,120"/>
 </map>

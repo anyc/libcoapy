@@ -1,99 +1,99 @@
 <map id="libcoapy.llapi.LStructure" name="libcoapy.llapi.LStructure">
-<area shape="rect" id="Node000001" title=" " alt="" coords="155,1389,332,1414"/>
-<area shape="rect" id="Node000003" href="$classlibcoapy_1_1llapi_1_1coap__addr__info__t.html" title=" " alt="" coords="386,5,529,45"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="243,1375,256,1109,282,690,301,475,323,284,349,138,363,87,378,56,390,43,394,47,382,59,368,89,354,139,328,285,306,476,288,691,261,1109,248,1375"/>
-<area shape="rect" id="Node000004" href="$classlibcoapy_1_1llapi_1_1coap__addr__tuple__t.html" title=" " alt="" coords="386,69,529,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="243,1375,257,1121,284,722,303,518,325,337,350,198,363,150,378,120,390,108,394,111,382,123,368,152,355,199,330,337,308,519,289,723,262,1121,249,1375"/>
-<area shape="rect" id="Node000005" href="$classlibcoapy_1_1llapi_1_1coap__address__t.html" title=" " alt="" coords="386,133,529,173"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="243,1375,258,1132,286,754,305,560,326,389,351,257,364,212,378,184,390,172,394,175,382,187,369,214,356,259,332,390,310,561,291,754,263,1132,249,1375"/>
-<area shape="rect" id="Node000006" href="$classlibcoapy_1_1llapi_1_1coap__async__t.html" title=" " alt="" coords="386,197,529,237"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="242,1375,242,1160,247,1000,256,824,273,646,297,481,313,408,332,344,353,290,378,248,390,236,394,239,382,251,358,292,337,346,318,410,302,482,278,647,262,824,252,1000,248,1160,247,1375"/>
-<area shape="rect" id="Node000007" href="$classlibcoapy_1_1llapi_1_1coap__attr__t.html" title=" " alt="" coords="386,261,529,301"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="242,1375,244,1171,250,1020,260,854,276,686,300,531,316,463,334,402,354,351,378,312,391,300,394,303,382,315,359,354,339,404,321,464,306,532,282,687,265,854,255,1020,250,1171,247,1375"/>
-<area shape="rect" id="Node000008" href="$classlibcoapy_1_1llapi_1_1coap__block__b__t.html" title=" " alt="" coords="386,325,529,365"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="242,1375,246,1181,252,1039,263,883,280,726,304,581,319,517,336,460,356,413,378,376,391,364,394,367,382,379,360,415,341,462,324,518,309,582,285,727,269,883,258,1039,251,1181,247,1375"/>
-<area shape="rect" id="Node000009" href="$classlibcoapy_1_1llapi_1_1coap__block__t.html" title=" " alt="" coords="386,389,529,429"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="242,1375,248,1192,255,1058,267,913,284,766,307,631,338,519,357,474,378,440,391,428,394,431,382,443,362,477,343,520,312,632,289,767,272,913,260,1059,253,1192,248,1375"/>
-<area shape="rect" id="Node000010" href="$classlibcoapy_1_1llapi_1_1coap__cache__entry__t.html" title=" " alt="" coords="386,453,529,493"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="243,1375,250,1203,270,943,287,807,311,681,340,577,358,536,378,504,391,492,394,496,382,507,363,538,345,579,316,683,293,808,275,943,255,1203,248,1375"/>
-<area shape="rect" id="Node000011" href="$classlibcoapy_1_1llapi_1_1coap__cache__key__t.html" title=" " alt="" coords="386,517,529,557"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="243,1375,252,1213,274,973,291,847,314,731,343,635,359,597,378,568,391,555,395,559,382,571,364,600,348,637,319,733,297,848,279,973,257,1214,248,1375"/>
-<area shape="rect" id="Node000012" href="$classlibcoapy_1_1llapi_1_1coap__context__t.html" title=" " alt="" coords="386,581,529,621"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="243,1375,254,1224,277,1003,295,888,317,782,345,693,361,659,378,632,391,619,395,623,382,635,365,661,350,695,323,783,300,889,283,1004,259,1225,249,1375"/>
-<area shape="rect" id="Node000013" href="$classlibcoapy_1_1llapi_1_1coap__dtls__cpsk__info__t.html" title=" " alt="" coords="386,645,529,685"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="244,1375,256,1236,281,1033,299,928,321,832,347,752,362,720,378,696,391,684,395,687,382,699,367,723,352,754,326,833,304,929,286,1034,261,1236,249,1375"/>
-<area shape="rect" id="Node000014" href="$classlibcoapy_1_1llapi_1_1coap__dtls__cpsk__t.html" title=" " alt="" coords="386,709,529,749"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="244,1374,258,1246,285,1063,303,968,324,882,349,810,363,782,378,760,391,748,395,752,382,763,368,784,354,812,329,883,308,970,290,1064,264,1246,250,1375"/>
-<area shape="rect" id="Node000015" href="$classlibcoapy_1_1llapi_1_1coap__dtls__key__t.html" title=" " alt="" coords="386,773,529,813"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="245,1375,261,1258,288,1094,307,1010,328,933,351,868,378,824,392,811,395,815,382,827,356,871,333,934,312,1011,294,1095,266,1259,250,1375"/>
-<area shape="rect" id="Node000016" href="$classlibcoapy_1_1llapi_1_1coap__dtls__pki__t.html" title=" " alt="" coords="386,837,529,877"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="241,1374,244,1284,250,1223,261,1156,278,1085,302,1015,335,948,378,888,392,875,395,880,382,891,340,950,307,1017,283,1087,266,1157,256,1224,250,1285,247,1375"/>
-<area shape="rect" id="Node000017" href="$classlibcoapy_1_1llapi_1_1coap__dtls__spsk__info__t.html" title=" " alt="" coords="386,901,529,941"/>
-<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="243,1375,249,1295,268,1183,285,1122,309,1061,339,1003,378,951,393,939,396,943,382,955,344,1006,314,1063,291,1123,274,1184,254,1295,248,1375"/>
-<area shape="rect" id="Node000018" href="$classlibcoapy_1_1llapi_1_1coap__dtls__spsk__t.html" title=" " alt="" coords="386,965,529,1005"/>
-<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="244,1375,254,1305,276,1210,293,1158,316,1107,344,1059,378,1015,393,1003,397,1007,382,1019,348,1062,320,1110,298,1160,281,1211,259,1306,249,1376"/>
-<area shape="rect" id="Node000019" href="$classlibcoapy_1_1llapi_1_1coap__endpoint__t.html" title=" " alt="" coords="386,1029,529,1069"/>
-<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="246,1375,259,1315,284,1237,301,1195,323,1154,348,1114,378,1079,394,1067,397,1072,382,1083,352,1118,327,1156,306,1197,289,1239,264,1317,251,1376"/>
-<area shape="rect" id="Node000020" href="$classlibcoapy_1_1llapi_1_1coap__fixed__point__t.html" title=" " alt="" coords="386,1093,529,1133"/>
-<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="249,1374,266,1326,292,1265,330,1200,352,1170,378,1143,395,1131,398,1136,382,1147,357,1174,334,1203,297,1267,271,1328,255,1376"/>
-<area shape="rect" id="Node000021" href="$classlibcoapy_1_1llapi_1_1coap__opt__filter__t.html" title=" " alt="" coords="386,1157,529,1197"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="254,1375,302,1294,337,1248,378,1207,397,1195,400,1200,382,1211,341,1251,306,1297,259,1378"/>
-<area shape="rect" id="Node000022" href="$classlibcoapy_1_1llapi_1_1coap__opt__iterator__t.html" title=" " alt="" coords="386,1221,529,1261"/>
-<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="262,1376,312,1325,344,1296,379,1271,400,1259,403,1264,381,1276,348,1301,316,1328,266,1380"/>
-<area shape="rect" id="Node000023" href="$classlibcoapy_1_1llapi_1_1coap__option.html" title=" " alt="" coords="386,1285,529,1325"/>
-<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="282,1380,379,1335,407,1323,409,1328,381,1340,284,1385"/>
-<area shape="rect" id="Node000024" href="$classlibcoapy_1_1llapi_1_1coap__option__t.html" title=" " alt="" coords="386,1349,529,1389"/>
-<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="342,1384,385,1377,386,1383,343,1389"/>
-<area shape="rect" id="Node000025" href="$classlibcoapy_1_1llapi_1_1coap__optlist__t.html" title=" " alt="" coords="386,1413,529,1453"/>
-<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="343,1413,386,1420,385,1425,342,1419"/>
-<area shape="rect" id="Node000026" href="$classlibcoapy_1_1llapi_1_1coap__oscore__conf__t.html" title=" " alt="" coords="386,1477,529,1517"/>
-<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="284,1418,381,1463,409,1475,407,1480,379,1468,282,1422"/>
-<area shape="rect" id="Node000027" href="$classlibcoapy_1_1llapi_1_1coap__pdu__t.html" title=" " alt="" coords="386,1541,529,1581"/>
-<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="266,1423,316,1474,348,1502,381,1527,403,1539,400,1544,379,1532,344,1506,312,1478,262,1426"/>
-<area shape="rect" id="Node000028" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__asn1__t.html" title=" " alt="" coords="386,1605,529,1645"/>
-<area shape="poly" id="edge27_Node000001_Node000028" title=" " alt="" coords="259,1425,306,1506,341,1551,382,1591,400,1603,397,1607,378,1595,337,1555,302,1509,254,1428"/>
-<area shape="rect" id="Node000029" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__define__t.html" title=" " alt="" coords="386,1669,529,1709"/>
-<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="255,1427,271,1475,297,1536,334,1599,357,1629,382,1655,398,1667,395,1671,378,1659,352,1632,330,1602,292,1538,266,1477,249,1428"/>
-<area shape="rect" id="Node000030" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pem__buf__t.html" title=" " alt="" coords="380,1733,535,1773"/>
-<area shape="poly" id="edge29_Node000001_Node000030" title=" " alt="" coords="251,1427,264,1486,289,1564,306,1605,327,1646,352,1685,382,1719,397,1731,394,1735,378,1723,348,1688,323,1649,301,1608,284,1566,259,1487,246,1428"/>
-<area shape="rect" id="Node000031" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pem__t.html" title=" " alt="" coords="386,1797,529,1837"/>
-<area shape="poly" id="edge30_Node000001_Node000031" title=" " alt="" coords="249,1427,259,1497,281,1591,298,1642,320,1693,348,1741,382,1783,397,1795,393,1799,378,1787,344,1744,316,1695,293,1644,276,1593,254,1498,244,1428"/>
-<area shape="rect" id="Node000032" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pkcs11__t.html" title=" " alt="" coords="385,1861,529,1901"/>
-<area shape="poly" id="edge31_Node000001_Node000032" title=" " alt="" coords="248,1428,254,1507,274,1619,291,1679,314,1740,344,1797,382,1847,396,1859,393,1863,378,1851,339,1799,309,1742,285,1681,268,1620,249,1508,243,1428"/>
-<area shape="rect" id="Node000033" href="$classlibcoapy_1_1llapi_1_1coap__proxy__entry__t.html" title=" " alt="" coords="386,1925,529,1965"/>
-<area shape="poly" id="edge32_Node000001_Node000033" title=" " alt="" coords="247,1428,250,1518,256,1579,266,1646,283,1716,307,1786,340,1852,382,1912,395,1923,392,1927,378,1915,335,1855,302,1788,278,1718,261,1647,250,1579,244,1518,241,1428"/>
-<area shape="rect" id="Node000034" href="$classlibcoapy_1_1llapi_1_1coap__proxy__server__list__t.html" title=" " alt="" coords="381,1989,534,2029"/>
-<area shape="poly" id="edge33_Node000001_Node000034" title=" " alt="" coords="250,1427,266,1544,294,1708,312,1792,333,1868,356,1932,382,1976,395,1987,392,1991,378,1979,351,1934,328,1870,307,1793,288,1709,261,1544,245,1428"/>
-<area shape="rect" id="Node000035" href="$classlibcoapy_1_1llapi_1_1coap__proxy__server__t.html" title=" " alt="" coords="386,2053,529,2093"/>
-<area shape="poly" id="edge34_Node000001_Node000035" title=" " alt="" coords="250,1428,264,1556,290,1739,308,1833,329,1919,354,1991,368,2018,382,2040,395,2051,391,2055,378,2043,363,2021,349,1993,324,1921,303,1834,285,1740,258,1557,244,1429"/>
-<area shape="rect" id="Node000036" href="$classlibcoapy_1_1llapi_1_1coap__resource__t.html" title=" " alt="" coords="386,2117,529,2157"/>
-<area shape="poly" id="edge35_Node000001_Node000036" title=" " alt="" coords="249,1427,261,1566,286,1769,304,1873,326,1969,352,2049,367,2080,382,2104,395,2115,391,2119,378,2107,362,2082,347,2051,321,1971,299,1874,281,1769,256,1567,244,1428"/>
-<area shape="rect" id="Node000037" href="$classlibcoapy_1_1llapi_1_1coap__session__t.html" title=" " alt="" coords="386,2181,529,2221"/>
-<area shape="poly" id="edge36_Node000001_Node000037" title=" " alt="" coords="249,1428,259,1578,283,1799,300,1914,323,2020,350,2107,365,2141,382,2168,395,2179,391,2183,378,2171,361,2144,345,2109,317,2021,295,1915,277,1800,254,1578,243,1428"/>
-<area shape="rect" id="Node000038" href="$classlibcoapy_1_1llapi_1_1coap__sockaddr__un.html" title=" " alt="" coords="386,2245,529,2285"/>
-<area shape="poly" id="edge37_Node000001_Node000038" title=" " alt="" coords="248,1428,257,1589,279,1829,297,1955,319,2070,348,2166,364,2203,382,2232,395,2243,391,2247,378,2235,359,2206,343,2168,314,2071,291,1955,274,1830,252,1589,243,1428"/>
-<area shape="rect" id="Node000039" href="$classlibcoapy_1_1llapi_1_1coap__socket__t.html" title=" " alt="" coords="386,2309,529,2349"/>
-<area shape="poly" id="edge38_Node000001_Node000039" title=" " alt="" coords="248,1428,255,1600,275,1859,293,1995,316,2120,345,2224,363,2265,382,2296,394,2307,391,2311,378,2299,358,2267,340,2226,311,2121,287,1996,270,1860,250,1600,243,1428"/>
-<area shape="rect" id="Node000040" href="$classlibcoapy_1_1llapi_1_1coap__string__t.html" title=" " alt="" coords="386,2373,529,2413"/>
-<area shape="poly" id="edge39_Node000001_Node000040" title=" " alt="" coords="248,1428,253,1611,260,1744,272,1889,289,2035,312,2170,343,2282,362,2326,382,2360,394,2371,391,2375,378,2363,357,2329,338,2284,307,2171,284,2036,267,1890,255,1744,248,1611,242,1428"/>
-<area shape="rect" id="Node000044" href="$classlibcoapy_1_1llapi_1_1coap__subscription__t.html" title=" " alt="" coords="386,2437,529,2477"/>
-<area shape="poly" id="edge43_Node000001_Node000044" title=" " alt="" coords="247,1428,251,1622,258,1764,269,1919,285,2076,309,2220,324,2284,341,2341,360,2388,382,2424,394,2435,391,2439,378,2427,356,2390,336,2342,319,2286,304,2221,280,2076,263,1920,252,1764,246,1622,242,1428"/>
-<area shape="rect" id="Node000045" href="$classlibcoapy_1_1llapi_1_1coap__tls__version__t.html" title=" " alt="" coords="386,2501,529,2541"/>
-<area shape="poly" id="edge44_Node000001_Node000045" title=" " alt="" coords="247,1428,250,1632,255,1783,265,1949,282,2116,306,2270,321,2339,339,2399,359,2449,382,2488,394,2499,391,2503,378,2491,354,2451,334,2401,316,2340,300,2271,276,2116,260,1949,250,1783,244,1632,242,1428"/>
-<area shape="rect" id="Node000046" href="$classlibcoapy_1_1llapi_1_1coap__upa__abbrev__t.html" title=" " alt="" coords="386,2565,529,2605"/>
-<area shape="poly" id="edge45_Node000001_Node000046" title=" " alt="" coords="247,1428,248,1642,252,1803,262,1979,278,2156,302,2320,318,2393,337,2457,358,2511,382,2552,394,2563,390,2567,378,2555,353,2513,332,2459,313,2394,297,2321,273,2157,256,1979,247,1803,242,1643,242,1428"/>
-<area shape="rect" id="Node000047" href="$classlibcoapy_1_1llapi_1_1coap__uri__t.html" title=" " alt="" coords="386,2629,529,2669"/>
-<area shape="poly" id="edge46_Node000001_Node000047" title=" " alt="" coords="249,1428,263,1671,291,2048,310,2242,332,2413,356,2544,369,2589,382,2616,394,2627,390,2631,378,2619,364,2590,351,2545,326,2414,305,2242,286,2049,258,1671,243,1428"/>
-<area shape="rect" id="Node000048" href="$classlibcoapy_1_1llapi_1_1epoll__event.html" title=" " alt="" coords="386,2693,529,2733"/>
-<area shape="poly" id="edge47_Node000001_Node000048" title=" " alt="" coords="249,1427,262,1681,289,2080,308,2284,330,2465,355,2604,368,2651,382,2680,394,2691,390,2695,378,2683,363,2653,350,2605,325,2466,303,2285,284,2080,257,1682,243,1428"/>
-<area shape="rect" id="Node000049" href="$classlibcoapy_1_1llapi_1_1fd__set.html" title=" " alt="" coords="382,2758,533,2783"/>
-<area shape="poly" id="edge48_Node000001_Node000049" title=" " alt="" coords="248,1428,260,1694,286,2113,304,2328,326,2519,353,2665,367,2714,382,2744,397,2756,394,2760,378,2747,362,2716,347,2666,321,2520,299,2329,281,2114,255,1694,243,1428"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,1389,107,1414"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,1399,155,1399,155,1404,120,1404"/>
-<area shape="rect" id="Node000041" href="$classlibcoapy_1_1llapi_1_1coap__binary__t.html" title=" " alt="" coords="583,2341,725,2381"/>
-<area shape="poly" id="edge40_Node000040_Node000041" title=" " alt="" coords="541,2377,582,2370,583,2376,542,2382"/>
-<area shape="rect" id="Node000043" href="$classlibcoapy_1_1llapi_1_1coap__str__const__t.html" title=" " alt="" coords="583,2405,725,2445"/>
-<area shape="poly" id="edge42_Node000040_Node000043" title=" " alt="" coords="542,2404,583,2411,582,2416,541,2410"/>
-<area shape="rect" id="Node000042" href="$classlibcoapy_1_1llapi_1_1coap__bin__const__t.html" title=" " alt="" coords="773,2341,916,2381"/>
-<area shape="poly" id="edge41_Node000041_Node000042" title=" " alt="" coords="739,2359,773,2359,773,2364,739,2364"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="154,1504,330,1532"/>
+<area shape="rect" id="Node000003" href="$classlibcoapy_1_1llapi_1_1coap__addr__info__t.html" title=" " alt="" coords="384,5,526,50"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="241,1488,253,1200,279,747,297,515,319,308,345,150,360,95,376,61,391,48,388,53,380,64,365,97,351,151,325,309,302,515,284,747,259,1200,247,1489"/>
+<area shape="rect" id="Node000004" href="$classlibcoapy_1_1llapi_1_1coap__addr__tuple__t.html" title=" " alt="" coords="384,75,526,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="242,1489,254,1213,281,782,299,561,321,365,346,215,361,163,376,130,391,117,388,122,380,133,366,165,352,216,326,366,304,562,286,782,259,1213,247,1489"/>
+<area shape="rect" id="Node000005" href="$classlibcoapy_1_1llapi_1_1coap__address__t.html" title=" " alt="" coords="384,144,526,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="242,1489,255,1225,282,817,301,608,323,422,348,279,361,230,376,199,391,187,388,192,380,203,366,232,353,281,328,423,306,608,288,817,260,1226,247,1489"/>
+<area shape="rect" id="Node000006" href="$classlibcoapy_1_1llapi_1_1coap__async__t.html" title=" " alt="" coords="384,213,526,258"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="242,1489,256,1238,284,851,303,654,325,478,349,344,362,298,376,269,391,256,388,261,380,272,367,300,354,345,330,479,308,654,290,851,262,1238,247,1489"/>
+<area shape="rect" id="Node000007" href="$classlibcoapy_1_1llapi_1_1coap__attr__t.html" title=" " alt="" coords="384,283,526,327"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="240,1489,241,1267,245,1104,255,925,271,744,295,576,311,502,330,436,351,381,376,338,391,326,388,330,380,341,356,383,335,438,316,503,301,577,276,745,260,925,251,1104,246,1267,245,1489"/>
+<area shape="rect" id="Node000008" href="$classlibcoapy_1_1llapi_1_1coap__block__b__t.html" title=" " alt="" coords="384,352,526,397"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="240,1489,243,1279,248,1125,259,957,275,787,299,630,314,561,332,499,353,448,376,407,391,395,388,400,380,411,357,450,337,501,320,562,304,631,280,788,264,957,254,1125,248,1279,246,1489"/>
+<area shape="rect" id="Node000009" href="$classlibcoapy_1_1llapi_1_1coap__block__t.html" title=" " alt="" coords="384,421,526,466"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="241,1489,245,1291,251,1147,262,989,279,831,303,685,317,620,334,563,354,514,376,477,391,464,388,469,380,480,359,517,339,564,323,621,308,686,284,832,267,990,256,1147,250,1291,246,1489"/>
+<area shape="rect" id="Node000010" href="$classlibcoapy_1_1llapi_1_1coap__cache__entry__t.html" title=" " alt="" coords="384,491,526,535"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="241,1489,247,1302,254,1168,266,1021,283,875,306,739,337,626,355,581,376,546,391,533,389,538,380,549,360,583,342,627,311,740,288,875,271,1022,259,1168,252,1302,246,1489"/>
+<area shape="rect" id="Node000011" href="$classlibcoapy_1_1llapi_1_1coap__cache__key__t.html" title=" " alt="" coords="384,560,526,605"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="241,1489,249,1314,270,1054,287,918,310,793,339,689,356,648,376,615,391,603,389,607,380,619,361,650,344,691,315,794,292,919,275,1054,254,1314,247,1489"/>
+<area shape="rect" id="Node000012" href="$classlibcoapy_1_1llapi_1_1coap__context__t.html" title=" " alt="" coords="384,629,526,674"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="242,1489,251,1326,273,1087,291,962,313,848,341,752,358,714,376,685,391,672,389,677,380,688,363,717,346,754,319,849,296,963,279,1087,256,1326,247,1489"/>
+<area shape="rect" id="Node000013" href="$classlibcoapy_1_1llapi_1_1coap__dtls__cpsk__info__t.html" title=" " alt="" coords="384,699,526,743"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="242,1488,253,1337,277,1119,295,1006,317,902,344,815,359,781,376,754,391,742,389,746,380,757,364,783,349,817,322,903,300,1007,282,1120,258,1338,247,1489"/>
+<area shape="rect" id="Node000014" href="$classlibcoapy_1_1llapi_1_1coap__dtls__cpsk__t.html" title=" " alt="" coords="384,768,526,813"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="243,1489,255,1350,281,1152,299,1050,321,956,346,878,360,847,376,823,392,811,389,816,380,827,365,850,351,880,326,958,304,1051,286,1153,261,1351,248,1489"/>
+<area shape="rect" id="Node000015" href="$classlibcoapy_1_1llapi_1_1coap__dtls__key__t.html" title=" " alt="" coords="384,837,526,882"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="243,1489,258,1362,285,1185,303,1094,324,1011,349,941,376,893,392,880,389,885,380,896,353,944,329,1012,308,1095,290,1186,263,1363,249,1489"/>
+<area shape="rect" id="Node000016" href="$classlibcoapy_1_1llapi_1_1coap__dtls__pki__t.html" title=" " alt="" coords="384,907,526,951"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="244,1489,261,1375,289,1219,307,1139,328,1066,351,1005,376,962,392,950,390,954,380,965,356,1007,333,1067,313,1140,294,1220,266,1376,249,1490"/>
+<area shape="rect" id="Node000017" href="$classlibcoapy_1_1llapi_1_1coap__dtls__spsk__info__t.html" title=" " alt="" coords="384,976,526,1021"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="240,1489,246,1402,253,1345,264,1282,281,1216,305,1150,336,1088,376,1031,392,1019,390,1024,380,1035,341,1090,310,1152,286,1217,269,1283,258,1346,251,1403,246,1489"/>
+<area shape="rect" id="Node000018" href="$classlibcoapy_1_1llapi_1_1coap__dtls__spsk__t.html" title=" " alt="" coords="384,1045,526,1090"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="242,1489,251,1414,272,1311,289,1255,312,1200,341,1148,376,1101,393,1088,390,1093,380,1104,345,1151,317,1203,294,1257,277,1312,256,1414,247,1490"/>
+<area shape="rect" id="Node000019" href="$classlibcoapy_1_1llapi_1_1coap__endpoint__t.html" title=" " alt="" coords="384,1115,526,1159"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="244,1489,257,1424,281,1340,298,1295,319,1250,345,1208,376,1170,394,1158,391,1162,380,1174,350,1211,324,1253,303,1297,286,1342,262,1426,250,1489"/>
+<area shape="rect" id="Node000020" href="$classlibcoapy_1_1llapi_1_1coap__fixed__point__t.html" title=" " alt="" coords="384,1184,526,1229"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="248,1489,263,1437,289,1371,327,1301,350,1269,376,1239,395,1227,392,1231,380,1243,354,1272,331,1304,294,1373,268,1439,253,1490"/>
+<area shape="rect" id="Node000021" href="$classlibcoapy_1_1llapi_1_1coap__opt__filter__t.html" title=" " alt="" coords="384,1253,526,1298"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="252,1490,272,1450,299,1402,334,1353,376,1308,396,1296,393,1301,380,1312,338,1356,304,1405,276,1453,257,1492"/>
+<area shape="rect" id="Node000022" href="$classlibcoapy_1_1llapi_1_1coap__opt__iterator__t.html" title=" " alt="" coords="384,1323,526,1367"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="261,1491,311,1435,342,1405,376,1377,399,1366,396,1370,380,1382,346,1409,314,1439,266,1494"/>
+<area shape="rect" id="Node000023" href="$classlibcoapy_1_1llapi_1_1coap__option.html" title=" " alt="" coords="384,1392,526,1437"/>
+<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="282,1495,377,1447,404,1435,401,1439,379,1451,286,1499"/>
+<area shape="rect" id="Node000024" href="$classlibcoapy_1_1llapi_1_1coap__option__t.html" title=" " alt="" coords="384,1461,526,1506"/>
+<area shape="poly" id="edge23_Node000001_Node000024" title=" " alt="" coords="343,1500,386,1493,382,1497,347,1504"/>
+<area shape="rect" id="Node000025" href="$classlibcoapy_1_1llapi_1_1coap__optlist__t.html" title=" " alt="" coords="384,1531,526,1575"/>
+<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="343,1533,386,1540,382,1543,346,1537"/>
+<area shape="rect" id="Node000026" href="$classlibcoapy_1_1llapi_1_1coap__oscore__conf__t.html" title=" " alt="" coords="384,1600,526,1645"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="283,1537,379,1585,405,1598,400,1600,377,1590,285,1542"/>
+<area shape="rect" id="Node000027" href="$classlibcoapy_1_1llapi_1_1coap__pdu__t.html" title=" " alt="" coords="384,1669,526,1714"/>
+<area shape="poly" id="edge26_Node000001_Node000027" title=" " alt="" coords="263,1542,314,1598,346,1628,380,1655,400,1668,395,1670,376,1659,342,1632,311,1602,264,1547"/>
+<area shape="rect" id="Node000028" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__asn1__t.html" title=" " alt="" coords="384,1739,526,1783"/>
+<area shape="poly" id="edge27_Node000001_Node000028" title=" " alt="" coords="255,1543,276,1584,304,1632,338,1681,380,1724,397,1737,392,1739,376,1728,334,1684,299,1634,272,1586,255,1549"/>
+<area shape="rect" id="Node000029" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__define__t.html" title=" " alt="" coords="384,1808,526,1853"/>
+<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="250,1544,268,1598,294,1664,331,1733,354,1765,380,1794,396,1807,391,1808,376,1798,350,1768,327,1735,289,1666,263,1600,250,1550"/>
+<area shape="rect" id="Node000030" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pem__buf__t.html" title=" " alt="" coords="378,1877,532,1922"/>
+<area shape="poly" id="edge29_Node000001_Node000030" title=" " alt="" coords="247,1545,262,1611,286,1695,303,1740,324,1784,350,1826,380,1863,395,1876,390,1878,376,1867,345,1829,319,1786,298,1742,281,1696,257,1612,247,1550"/>
+<area shape="rect" id="Node000031" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pem__t.html" title=" " alt="" coords="384,1947,526,1991"/>
+<area shape="poly" id="edge30_Node000001_Node000031" title=" " alt="" coords="245,1545,256,1622,277,1724,294,1779,317,1834,345,1886,380,1933,394,1945,389,1947,376,1936,341,1889,312,1836,289,1781,272,1726,251,1623,245,1550"/>
+<area shape="rect" id="Node000032" href="$classlibcoapy_1_1llapi_1_1coap__pki__key__pkcs11__t.html" title=" " alt="" coords="384,2016,527,2061"/>
+<area shape="poly" id="edge31_Node000001_Node000032" title=" " alt="" coords="243,1545,251,1634,258,1691,269,1754,286,1819,310,1884,341,1946,380,2002,394,2015,388,2016,376,2005,336,1949,305,1886,281,1821,264,1755,253,1692,246,1634,243,1550"/>
+<area shape="rect" id="Node000033" href="$classlibcoapy_1_1llapi_1_1coap__proxy__entry__t.html" title=" " alt="" coords="384,2085,526,2130"/>
+<area shape="poly" id="edge32_Node000001_Node000033" title=" " alt="" coords="247,1545,266,1660,294,1817,313,1897,333,1969,356,2030,380,2071,393,2084,388,2085,376,2075,351,2032,328,1971,307,1898,289,1818,261,1661,247,1550"/>
+<area shape="rect" id="Node000034" href="$classlibcoapy_1_1llapi_1_1coap__proxy__server__list__t.html" title=" " alt="" coords="379,2155,531,2199"/>
+<area shape="poly" id="edge33_Node000001_Node000034" title=" " alt="" coords="246,1545,263,1674,290,1851,308,1941,329,2024,353,2093,380,2141,393,2154,388,2155,376,2144,349,2095,324,2026,303,1942,285,1851,258,1674,246,1550"/>
+<area shape="rect" id="Node000035" href="$classlibcoapy_1_1llapi_1_1coap__proxy__server__t.html" title=" " alt="" coords="384,2224,526,2269"/>
+<area shape="poly" id="edge34_Node000001_Node000035" title=" " alt="" coords="245,1545,261,1686,286,1883,304,1985,326,2079,351,2156,365,2187,380,2210,393,2223,388,2224,376,2213,360,2189,346,2158,321,2080,299,1986,281,1884,255,1686,245,1550"/>
+<area shape="rect" id="Node000036" href="$classlibcoapy_1_1llapi_1_1coap__resource__t.html" title=" " alt="" coords="384,2293,526,2338"/>
+<area shape="poly" id="edge35_Node000001_Node000036" title=" " alt="" coords="245,1545,258,1699,282,1917,300,2030,322,2134,349,2220,364,2253,380,2279,393,2292,388,2293,376,2283,359,2256,344,2222,317,2135,295,2031,277,1918,253,1699,245,1551"/>
+<area shape="rect" id="Node000037" href="$classlibcoapy_1_1llapi_1_1coap__session__t.html" title=" " alt="" coords="384,2363,526,2407"/>
+<area shape="poly" id="edge36_Node000001_Node000037" title=" " alt="" coords="245,1545,256,1710,279,1949,296,2073,319,2188,346,2283,363,2320,380,2349,393,2362,387,2363,376,2352,358,2323,341,2285,313,2189,291,2074,273,1950,251,1711,244,1550"/>
+<area shape="rect" id="Node000038" href="$classlibcoapy_1_1llapi_1_1coap__sockaddr__un.html" title=" " alt="" coords="384,2432,526,2477"/>
+<area shape="poly" id="edge37_Node000001_Node000038" title=" " alt="" coords="244,1545,254,1723,275,1982,292,2118,315,2242,344,2346,361,2387,380,2418,393,2431,387,2432,376,2421,356,2389,339,2348,310,2244,287,2118,270,1983,249,1723,244,1551"/>
+<area shape="rect" id="Node000039" href="$classlibcoapy_1_1llapi_1_1coap__socket__t.html" title=" " alt="" coords="384,2501,526,2546"/>
+<area shape="poly" id="edge38_Node000001_Node000039" title=" " alt="" coords="244,1545,252,1734,259,1869,271,2015,288,2161,311,2297,342,2409,360,2453,380,2487,393,2501,387,2501,376,2491,355,2456,337,2411,306,2298,283,2162,266,2015,254,1869,247,1735,243,1550"/>
+<area shape="rect" id="Node000040" href="$classlibcoapy_1_1llapi_1_1coap__string__t.html" title=" " alt="" coords="384,2571,526,2615"/>
+<area shape="poly" id="edge39_Node000001_Node000040" title=" " alt="" coords="244,1545,250,1746,256,1890,267,2047,284,2205,308,2351,323,2415,339,2472,359,2520,380,2557,392,2570,387,2570,376,2560,354,2522,334,2474,317,2417,303,2352,279,2205,262,2047,251,1890,245,1746,243,1550"/>
+<area shape="rect" id="Node000044" href="$classlibcoapy_1_1llapi_1_1coap__subscription__t.html" title=" " alt="" coords="384,2640,526,2685"/>
+<area shape="poly" id="edge43_Node000001_Node000044" title=" " alt="" coords="243,1545,248,1758,254,1912,264,2080,280,2249,304,2405,320,2474,337,2536,357,2587,380,2626,392,2639,387,2639,376,2629,353,2589,332,2537,314,2476,299,2406,275,2249,259,2080,248,1912,243,1758,243,1551"/>
+<area shape="rect" id="Node000045" href="$classlibcoapy_1_1llapi_1_1coap__tls__version__t.html" title=" " alt="" coords="384,2709,526,2754"/>
+<area shape="poly" id="edge44_Node000001_Node000045" title=" " alt="" coords="243,1545,246,1769,251,1933,260,2112,276,2292,301,2459,316,2533,335,2599,356,2653,380,2695,392,2709,387,2709,376,2699,351,2656,330,2600,311,2535,295,2460,271,2293,255,2112,245,1933,241,1769,242,1550"/>
+<area shape="rect" id="Node000046" href="$classlibcoapy_1_1llapi_1_1coap__upa__abbrev__t.html" title=" " alt="" coords="384,2779,526,2823"/>
+<area shape="poly" id="edge45_Node000001_Node000046" title=" " alt="" coords="245,1545,262,1799,290,2185,308,2382,330,2557,354,2691,367,2737,380,2765,392,2778,387,2778,376,2768,362,2739,349,2693,325,2558,303,2383,284,2186,256,1799,244,1550"/>
+<area shape="rect" id="Node000047" href="$classlibcoapy_1_1llapi_1_1coap__uri__t.html" title=" " alt="" coords="384,2848,526,2893"/>
+<area shape="poly" id="edge46_Node000001_Node000047" title=" " alt="" coords="245,1545,260,1811,288,2220,306,2429,328,2614,353,2756,366,2804,380,2834,392,2848,387,2847,376,2837,361,2806,348,2757,323,2615,301,2429,282,2220,255,1811,244,1550"/>
+<area shape="rect" id="Node000048" href="$classlibcoapy_1_1llapi_1_1epoll__event.html" title=" " alt="" coords="384,2917,526,2962"/>
+<area shape="poly" id="edge47_Node000001_Node000048" title=" " alt="" coords="245,1545,259,1824,286,2255,304,2475,326,2671,352,2821,366,2872,380,2903,392,2917,387,2916,376,2907,361,2874,346,2822,321,2672,299,2476,281,2255,254,1824,244,1550"/>
+<area shape="rect" id="Node000049" href="$classlibcoapy_1_1llapi_1_1fd__set.html" title=" " alt="" coords="380,2986,530,3014"/>
+<area shape="poly" id="edge48_Node000001_Node000049" title=" " alt="" coords="244,1545,257,1838,281,2292,299,2524,322,2730,349,2887,364,2940,380,2973,393,2986,388,2985,376,2976,359,2942,343,2888,316,2731,294,2524,276,2292,252,1838,244,1551"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,1504,106,1532"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,1516,155,1517,151,1520,123,1520"/>
+<area shape="rect" id="Node000041" href="$classlibcoapy_1_1llapi_1_1coap__binary__t.html" title=" " alt="" coords="580,2536,722,2581"/>
+<area shape="poly" id="edge40_Node000040_Node000041" title=" " alt="" coords="540,2575,582,2570,578,2572,542,2580"/>
+<area shape="rect" id="Node000043" href="$classlibcoapy_1_1llapi_1_1coap__str__const__t.html" title=" " alt="" coords="580,2605,722,2650"/>
+<area shape="poly" id="edge42_Node000040_Node000043" title=" " alt="" coords="541,2606,583,2614,577,2616,542,2611"/>
+<area shape="rect" id="Node000042" href="$classlibcoapy_1_1llapi_1_1coap__bin__const__t.html" title=" " alt="" coords="770,2536,911,2581"/>
+<area shape="poly" id="edge41_Node000041_Node000042" title=" " alt="" coords="736,2556,772,2558,767,2559,738,2561"/>
 </map>
