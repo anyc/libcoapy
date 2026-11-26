@@ -1,3 +1,11 @@
+2026.11.26
+----------
+* add support for PKI and TLS encryption
+* support immediate session termination
+* improve debug output if loading C library fails
+* update to new libcoap
+* several fixes
+
 2026.05.06
 ----------
 * sendMessage(): add options parameter
