@@ -4,7 +4,7 @@
 	"libname_pattern": {
 		"dimensions": {
 			"version": ["", "-3"],
-			"ssl_lib": ["", "-openssl", "-gnutls"],
+			"ssl_lib": ["", "-openssl", "-gnutls", "-mbedtls", "-wolfssl", "-openhitls", "-tinydtls"],
 			"tag": [".so.3", ".so", ".dll"],
 			},
 		"pattern": "{clibrary}{version}{ssl_lib}{tag}",

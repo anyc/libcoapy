@@ -4098,7 +4098,7 @@ project_name="libcoap"
 
 libnames = []
 for version in ['', '-3']:
-	for ssl_lib in ['', '-openssl', '-gnutls']:
+	for ssl_lib in ['', '-openssl', '-gnutls', '-mbedtls', '-wolfssl', '-openhitls', '-tinydtls']:
 		for tag in ['.so.3', '.so', '.dll']:
 			libnames.append(f"libcoap{version}{ssl_lib}{tag}")
 
