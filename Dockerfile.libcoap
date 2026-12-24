@@ -1,0 +1,33 @@
+FROM python:3.11-slim
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update \
+    && apt-get install --yes --no-install-recommends \
+        autoconf \
+        automake \
+        build-essential \
+        ca-certificates \
+        git \
+        libssl-dev \
+        libtool \
+        pkg-config \
+    && git clone --depth 1 --branch develop https://github.com/obgm/libcoap.git /tmp/libcoap \
+    && cd /tmp/libcoap \
+    && ./autogen.sh \
+    && ./configure --with-openssl --disable-documentation \
+    && make --jobs="$(nproc)" \
+    && make install \
+    && ldconfig \
+    && cd / \
+    && rm -rf /tmp/libcoap \
+    && apt-get purge --yes \
+        autoconf \
+        automake \
+        build-essential \
+        git \
+        libssl-dev \
+        libtool \
+        pkg-config \
+    && apt-get autoremove --yes \
+    && rm -rf /var/lib/apt/lists/*
