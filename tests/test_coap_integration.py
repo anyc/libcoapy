@@ -19,13 +19,8 @@ class CoapClientServerIntegrationTest(unittest.TestCase):
         client_context = None
         server_thread = None
         original_set_app_data2 = getattr(session_module, "coap_session_set_app_data2", None)
-        original_uri_into_optlist = getattr(session_module, "coap_uri_into_optlist", None)
-        if original_uri_into_optlist is None:
-            # Older libcoap versions accept an omitted Uri-Host for this local request.
-            session_module.coap_uri_into_optlist = lambda *args: None
         if original_set_app_data2 is None:
-            # Debian's libcoap 4.3.4 predates the callback variant. Keep app data
-            # alive through the contexts and use the equivalent older API there.
+            # Keep app data alive through the contexts when only the legacy setter exists.
             session_module.coap_session_set_app_data2 = (
                 lambda ll_session, app_data, callback: session_module.coap_session_set_app_data(
                     ll_session, app_data
@@ -37,7 +32,7 @@ class CoapClientServerIntegrationTest(unittest.TestCase):
             def handle_request(resource, session, request, query, response):
                 response.payload = b"pong"
 
-            resource = CoapResource(server_context, "", observable=False)
+            resource = CoapResource(server_context, "health", observable=False)
             resource.addHandler(handle_request)
             server_context.addResource(resource)
 
@@ -50,7 +45,7 @@ class CoapClientServerIntegrationTest(unittest.TestCase):
 
             client_context = CoapContext()
             session = client_context.newSession(f"coap://127.0.0.1:{port}")
-            response = session.request(timeout_ms=2000, io_timeout_ms=50)
+            response = session.request(path="health", timeout_ms=2000, io_timeout_ms=50)
 
             self.assertEqual(response.payload, b"pong")
         finally:
@@ -62,8 +57,6 @@ class CoapClientServerIntegrationTest(unittest.TestCase):
             server_context.release()
             if original_set_app_data2 is None:
                 del session_module.coap_session_set_app_data2
-            if original_uri_into_optlist is None:
-                del session_module.coap_uri_into_optlist
 
 
 if __name__ == "__main__":

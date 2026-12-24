@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Build libcoap with OpenSSL
+        run: docker build --file Dockerfile.libcoap --tag libcoap-openssl .
       - name: Build test container
         run: docker build --file Dockerfile.test --tag libcoapy-tests .
       - name: Run tests in container
