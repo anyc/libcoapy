@@ -1,12 +1,21 @@
-name: Doxygen GitHub Pages Deploy Action
+name: Tests and Doxygen GitHub Pages Deploy
 
 on:
   push:
-    branches:
-      - master
 
 jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build test container
+        run: docker build --file Dockerfile.test --tag libcoapy-tests .
+      - name: Run tests in container
+        run: docker run --rm libcoapy-tests
+
   deploy:
+    if: github.ref == 'refs/heads/master'
+    needs: test
     runs-on: ubuntu-latest
     permissions:
       contents: write
