@@ -1,4 +1,6 @@
 import asyncio
+import ctypes
+import gc
 import importlib
 import types
 import unittest
@@ -7,6 +9,7 @@ from unittest.mock import Mock, patch
 
 session_module = importlib.import_module("libcoapy.CoapSession")
 pdu_module = importlib.import_module("libcoapy.CoapPDU")
+context_module = importlib.import_module("libcoapy.CoapContext")
 
 
 class FakePDU:
@@ -29,6 +32,88 @@ class RequestFactory:
 	@classmethod
 	def createFrom(cls, pdu, session):
 		return pdu
+
+
+class CoapContextPSKCallbackTest(unittest.TestCase):
+	def setUp(self):
+		self.session = types.SimpleNamespace()
+		self.ctx = types.SimpleNamespace(psk_hint="server hint", psk_key="secret")
+		self.get_app_data = patch.object(
+			context_module,
+			"coap_session_get_app_data",
+			return_value=self.session,
+		)
+		self.get_app_data_mock = self.get_app_data.start()
+
+	def tearDown(self):
+		self.get_app_data.stop()
+
+	def test_sni_callback_keeps_result_and_buffers_alive_on_python_session(self):
+		address = context_module.CoapContext._verify_psk_sni_callback(
+			ctypes.c_char_p(b"example"), 1234, self.ctx
+		)
+		gc.collect()
+
+		result = ctypes.cast(
+			address,
+			ctypes.POINTER(context_module.coap_dtls_spsk_info_t),
+		).contents
+		self.assertEqual(ctypes.string_at(result.hint.s, result.hint.length), b"server hint")
+		self.assertEqual(ctypes.string_at(result.key.s, result.key.length), b"secret")
+		self.assertEqual(
+			ctypes.addressof(self.session.dtls_spsk_sni_cb_data[0]),
+			ctypes.addressof(result),
+		)
+		self.get_app_data_mock.assert_called_once_with(1234)
+
+	def test_identity_callback_keeps_result_and_buffer_alive_on_python_session(self):
+		address = context_module.CoapContext._verify_id_callback(
+			ctypes.POINTER(context_module.coap_bin_const_t)(), 5678, self.ctx
+		)
+		gc.collect()
+
+		result = ctypes.cast(
+			address,
+			ctypes.POINTER(context_module.coap_bin_const_t),
+		).contents
+		self.assertEqual(ctypes.string_at(result.s, result.length), b"secret")
+		self.assertEqual(
+			ctypes.addressof(self.session.dtls_spsk_id_cb_data[0]),
+			ctypes.addressof(result),
+		)
+		self.get_app_data_mock.assert_called_once_with(5678)
+
+
+class CoapClientPSKCallbackTest(unittest.TestCase):
+	def test_identity_hint_callback_keeps_result_and_buffers_alive(self):
+		ctx = types.SimpleNamespace(
+			psk_hint="client identity",
+			psk_key="client secret",
+			dtls_psk=types.SimpleNamespace(),
+		)
+		server_hint = context_module.coap_str_const_t("server hint")
+
+		address = session_module.CoapClientSession._validate_ih_call_back(
+			ctypes.pointer(server_hint), 1234, ctx
+		)
+		gc.collect()
+
+		result = ctypes.cast(
+			address,
+			ctypes.POINTER(context_module.coap_dtls_cpsk_info_t),
+		).contents
+		self.assertEqual(
+			ctypes.string_at(result.identity.s, result.identity.length),
+			b"client identity",
+		)
+		self.assertEqual(
+			ctypes.string_at(result.key.s, result.key.length),
+			b"client secret",
+		)
+		self.assertEqual(
+			ctypes.addressof(ctx.dtls_psk.cb_data._obj),
+			ctypes.addressof(result),
+		)
 
 
 class CoapSessionResponseHandlerTest(unittest.TestCase):

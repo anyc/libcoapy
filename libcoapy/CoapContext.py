@@ -161,7 +161,7 @@ class CoapContext():
 		return None
 	
 	@staticmethod
-	def _verify_psk_sni_callback(sni, session, self):
+	def _verify_psk_sni_callback(sni, ll_session, self):
 		result = coap_dtls_spsk_info_t()
 		
 		if hasattr(self, "verify_psk_sni_callback"):
@@ -175,39 +175,50 @@ class CoapContext():
 		if isinstance(key, str):
 			key = key.encode()
 		
-		result.hint.s = bytes2uint8p(hint)
-		result.key.s = bytes2uint8p(key)
+		hint_buffer = ct.create_string_buffer(hint)
+		key_buffer = ct.create_string_buffer(key)
+		result.hint.s = ct.cast(hint_buffer, ct.POINTER(ct.c_uint8))
+		result.key.s = ct.cast(key_buffer, ct.POINTER(ct.c_uint8))
 		
 		result.hint.length = len(hint)
 		result.key.length = len(key)
 		
-		session.dtls_spsk_sni_cb_data = ct.byref(result)
+		session = coap_session_get_app_data(ll_session)
+		if session is not None:
+			session.dtls_spsk_sni_cb_data = (result, hint_buffer, key_buffer)
+		else:
+			self._dtls_spsk_sni_cb_data = (result, hint_buffer, key_buffer)
 		
 		# for some reason, ctypes expects an integer that it converts itself to c_void_p
 		# https://bugs.python.org/issue1574593
-		return ct.cast(session.dtls_spsk_sni_cb_data, ct.c_void_p).value
+		return ct.addressof(result)
 	
 	@staticmethod
-	def _verify_id_callback(identity, session, self):
+	def _verify_id_callback(identity, ll_session, self):
 		result = coap_bin_const_t()
 		
 		if hasattr(self, "verify_id_callback"):
-			key = self.verify_id_callback(self, sni, session)
+			key = self.verify_id_callback(self, identity, coap_session_get_app_data(ll_session))
 		else:
 			key = getattr(self, "psk_key", "")
 		
 		if isinstance(key, str):
 			key = key.encode()
 		
-		result.s = bytes2uint8p(key)
+		key_buffer = ct.create_string_buffer(key)
+		result.s = ct.cast(key_buffer, ct.POINTER(ct.c_uint8))
 		
 		result.length = len(key)
 		
-		session.dtls_spsk_id_cb_data = ct.byref(result)
+		session = coap_session_get_app_data(ll_session)
+		if session is not None:
+			session.dtls_spsk_id_cb_data = (result, key_buffer)
+		else:
+			self._dtls_spsk_id_cb_data = (result, key_buffer)
 		
 		# for some reason, ctypes expects an integer that it converts itself to c_void_p
 		# https://bugs.python.org/issue1574593
-		return ct.cast(session.dtls_spsk_id_cb_data, ct.c_void_p).value
+		return ct.addressof(result)
 	
 	def setup_dtls_psk(self, hint=None, key=None):
 		self.dtls_spsk = coap_dtls_spsk_t()
