@@ -7,8 +7,8 @@ var searchData=
   ['_5fenable_5fmulticast_4',['_enable_multicast',['../classlibcoapy_1_1CoapContext_1_1CoapContext.html#adcbcce4f767027df06dd5e4a9532de8c',1,'libcoapy::CoapContext::CoapContext']]],
   ['_5fhandler_5',['_handler',['../classlibcoapy_1_1CoapResource_1_1CoapResource.html#a3e7fb5b28b6d81d4934b62b17aca237a',1,'libcoapy::CoapResource::CoapResource']]],
   ['_5fvalidate_5fih_5fcall_5fback_6',['_validate_ih_call_back',['../classlibcoapy_1_1CoapSession_1_1CoapClientSession.html#ab158d49aa3e5dc706298b5c8e7a315ca',1,'libcoapy::CoapSession::CoapClientSession']]],
-  ['_5fverify_5fid_5fcallback_7',['_verify_id_callback',['../classlibcoapy_1_1CoapContext_1_1CoapContext.html#a81cc7ce04e69d53bb51008bfbfc20f88',1,'libcoapy::CoapContext::CoapContext']]],
-  ['_5fverify_5fpsk_5fsni_5fcallback_8',['_verify_psk_sni_callback',['../classlibcoapy_1_1CoapContext_1_1CoapContext.html#a669ac0ca04a94a5fe14ba02633191957',1,'libcoapy::CoapContext::CoapContext']]],
+  ['_5fverify_5fid_5fcallback_7',['_verify_id_callback',['../classlibcoapy_1_1CoapContext_1_1CoapContext.html#a3728337a42cbb3567a53ef37fb4286a3',1,'libcoapy::CoapContext::CoapContext']]],
+  ['_5fverify_5fpsk_5fsni_5fcallback_8',['_verify_psk_sni_callback',['../classlibcoapy_1_1CoapContext_1_1CoapContext.html#a8658361701901f7d58656de67566f9fe',1,'libcoapy::CoapContext::CoapContext']]],
   ['_5fwrapper_5ftxpayloadcallback_9',['_wrapper_txPayloadCallback',['../classlibcoapy_1_1CoapPDU_1_1CoapPDU.html#a9ffcf9b3f5ab1c65fb149ea00b06cbb2',1,'libcoapy::CoapPDU::CoapPDU']]],
   ['_5fwrapper_5ftxpayloadreleasecallback_10',['_wrapper_txPayloadReleaseCallback',['../classlibcoapy_1_1CoapPDU_1_1CoapPDU.html#aad6746aaeffc163bc0f46f8deff61857',1,'libcoapy::CoapPDU::CoapPDU']]]
 ];
